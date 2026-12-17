@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="24" viewBox="0 0 132 24" role="img" aria-label="FlexSoft">
+  <!-- Плейсхолдер: замените этот файл на настоящий логотип FlexSoft (светлый, для тёмного фона) -->
+  <rect x="0.5" y="0.5" width="23" height="23" rx="6" fill="none" stroke="#E8B86D"/>
+  <path d="M8 6.5h9M8 6.5v11M8 12h6.5" stroke="#E8B86D" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  <text x="32" y="17.5" fill="#F3F5FA" font-family="Manrope, Inter, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="-0.2">FlexSoft</text>
+</svg>
